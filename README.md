@@ -3,6 +3,26 @@
 -- Project Overview
 This project focuses on analyzing E-Commerce sales performance using Microsoft Power BI. The dashboard provides insights into sales, profit, orders, product performance, and customer purchasing trends through interactive visualizations.
 
+-- Dashboard Preview --
+
+1. E-Commerce Dashboard
+![E-Commerce Dashboard](Ecommerce_Dashboard.png)
+
+2. Business Overview
+![E-Commerce Overview](Ecommerce_Overview.png)
+
+3. KPI Analysis
+![KPI Analysis](Ecommerce_KPI_Analysis.png)
+
+4. Sales Analysis
+![Sales Analysis](Ecommerce_Sales_Analysis.png)
+
+5. Category Analysis
+![Category Analysis](Ecommerce_Category_Analysis.png)
+
+6. Additional Insights
+![Additional Insights](Ecommerce_Additional_Insights.png)
+
 -- Key Features --
 
 KPI tracking for Total Sales, Total Profit, Total Orders, and Average Order Value.
